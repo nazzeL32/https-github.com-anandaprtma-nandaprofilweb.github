@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Halaman Profil Pribadi">
+    <meta name="keywords" content="profil, biodata, about me">
+    <meta name="author" content="Ananda Pratama">
+    <title>Profil Saya - Biodata Lengkap</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #667eea, #764ba2);
+            color: #333;
+            line-height: 1.6;
+            padding: 20px;
+            animation: fadeIn 1.5s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {opacity: 0;}
+            to {opacity: 1;}
+        }
+
+        @keyframes slideUp {
+            from {
+                transform: translateY(40px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        body > *:not(header):not(footer) {
+            background: #ffffff;
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            transition: 0.4s;
+            animation: slideUp 1s ease forwards;
+        }
+
+        body > *:not(header):not(footer):hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        header {
+            text-align: center;
+            color: white;
+            margin-bottom: 30px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            letter-spacing: 2px;
+            text-shadow: 0 0 10px rgba(255,255,255,0.7);
+        }
+
+        img {
+            display: block;
+            margin: 20px auto;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+            transition: 0.4s;
+        }
+
+        img:hover {
+            transform: scale(1.08) rotate(2deg);
+        }
+
+        h2 {
+            margin-bottom: 15px;
+            color: #764ba2;
+            border-left: 5px solid #667eea;
+            padding-left: 10px;
+            transition: 0.3s;
+        }
+
+        h2:hover {
+            color: #667eea;
+            letter-spacing: 1px;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            transition: 0.3s;
+        }
+
+        li:hover {
+            color: #667eea;
+            transform: translateX(5px);
+        }
+
+        .jadwal {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        .jadwal th {
+            background: #667eea;
+            color: white;
+            padding: 12px;
+        }
+
+        .jadwal td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        .jadwal tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        .jadwal tr:hover {
+            background-color: #e0e7ff;
+            transform: scale(1.01);
+            transition: 0.3s;
+        }
+
+        a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.3s;
+        }
+
+        a:hover {
+            text-decoration: underline;
+            color: #764ba2;
+        }
+
+        footer {
+            text-align: center;
+            color: white;
+            margin-top: 30px;
+            font-size: 14px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        hr {
+            border: none;
+            height: 2px;
+            background: rgba(255,255,255,0.5);
+            margin: 15px 0;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header>
+        <h1>🌟 BIODATA PRIBADI 🌟</h1>
+        <hr>
+    </header>
+
+    <!-- FOTO PROFIL -->
+    <h2>Foto Profil</h2>
+    <img src="foto.jpeg" alt="Foto Profil Saya" width="200" height="250">
+    
+    <!-- BIODATA -->
+    <h2>📝 Tentang Saya</h2>
+    <p>
+       Perkenalkan, nama saya Ananda Pratama.
+       Saya adalah mahasiswa Sistem Informasi di Universitas Muhammadiyah Sumatera Utara yang memiliki minat besar dalam dunia teknologi.
+       Saya senang mempelajari hal-hal baru, mengembangkan keterampilan di bidang IT, serta berusaha menciptakan solusi digital yang bermanfaat.
+    </p>
+
+    <!-- DATA PRIBADI -->
+    <h2>📋 Data Pribadi</h2>
+    <ul>
+        <li><strong>Nama Lengkap:</strong> Ananda Pratama</li>
+        <li><strong>Tempat, Tanggal Lahir:</strong> Bandar Klippa, 04 Mei 2005</li>
+        <li><strong>Alamat:</strong> Jln. Trimurti Pasar IV Tembung Gg.Sepakat7</li>
+        <li><strong>Status:</strong> Belum Menikah</li>
+        <li><strong>Agama:</strong> Islam</li>
+        <li><strong>Kewarganegaraan:</strong> Indonesia</li>
+    </ul>
+
+    <!-- HOBI -->
+    <h2>🎨 Hobi & Minat</h2>
+    <ul>
+        <li>Nonton Film</li>
+        <li>Badminton</li>
+        <li>Voli</li>
+        <li>Mendengar Musik</li>
+    </ul>
+
+    <!-- PENDIDIKAN -->
+    <h2>🎓 Riwayat Pendidikan</h2>
+    <ol>
+        <li><strong>SD PAB 19</strong> (2012 - 2018)</li>
+        <li><strong>SMP TamanSiswa Medan</strong> (2018 - 2021)</li>
+        <li><strong>SMK Negeri 1 Percut Sei Tuan</strong> (2021 - 2024)<br>
+            Lulus di jurusan Teknik Komputer Dan Jaringan (TKJ)
+        </li>
+        <li><strong>Universitas Muhammadiyah Sumatera Utara</strong> (2024 - Sekarang)<br>
+            Jurusan Sistem Informasi, IPK 3.70/3.80
+        </li>
+    </ol>
+
+    <!-- KETERAMPILAN -->
+    <h2>💻 Keterampilan</h2>
+    <ul>
+        <li><strong>Programming Languages:</strong> HTML, CSS, Python</li>
+        <li><strong>Frameworks:</strong> React, Node.js, Express</li>
+        <li><strong>Database:</strong> MySQL, MongoDB, PostgreSQL</li>
+        <li><strong>Tools:</strong> Git, VS Code, Docker, Linux</li>
+        <li><strong>Languages:</strong> Indonesia (Native), English (Advanced)</li>
+    </ul>
+
+    <!-- PENGALAMAN -->
+    <h2>💼 Pengalaman</h2>
+    <ul>
+        <li><strong>PKL Teknisi Jaringan</strong> - 2023<br>
+            Instalasi dan konfigurasi WIFI, crimping kabel LAN, serta troubleshooting
+        </li>
+        <li><strong>PKL Teknisi Service Laptop/PC</strong> - 2024<br>
+            Instal ulang sistem operasi, update hardware, dan perbaikan kerusakan laptop/PC
+        </li>
+    </ul>
+
+    <h2>🏆 Pencapaian</h2>
+    <ul>
+        <li>Mampu membuat ERD dan DFD untuk analisis sistem</li>
+        <li>Juara Turnamen DBL Mobile Legend</li>
+        <li>Dapat mengelola database dan membuat query SQL</li>
+    </ul>
+
+    <!-- JADWAL -->
+    <h2>📅 Jadwal Harian</h2>
+    <table class="jadwal">
+        <thead>
+            <tr>
+                <th>Waktu</th>
+                <th>Kegiatan</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td>06:00 - 07:00</td><td>Bangun & Persiapan Kuliah</td></tr>
+            <tr><td>07:00 - 12:30</td><td>Kuliah</td></tr>
+            <tr><td>13:00 - 14:00</td><td>Istirahat & Makan Siang</td></tr>
+            <tr><td>13:00 - 16:00</td><td>Lanjut Kuliah (jika ada) & free time</td></tr>
+            <tr><td>16:00 - 19:00</td><td>Free Time</td></tr>
+            <tr><td>19:00 - 22:00</td><td>Belajar / Kerjakan Tugas</td></tr>
+        </tbody>
+    </table>
+
+    <!-- KONTAK -->
+    <h2>📞 Kontak Saya</h2>
+    <ul>
+        <li><strong>Email:</strong> <a href="mailto:nandaprtma32@gmail.com">nandaprtma32@gmail.com</a></li>
+        <li><strong>Telepon:</strong> <a href="tel:+6283119888964">+62 831-1924-3194</a></li>
+        <li><strong>GitHub:</strong> <a href="https://github.com/nazzeL32" target="_blank">https://github.com/nazzeL32</a></li>
+    </ul>
+
+    <hr>
+    <footer>
+        <p>
+            &copy; 2026 Ananda Pratama. All rights reserved.<br>
+            Halaman ini dibuat untuk pembelajaran HTML dasar.
+        </p>
+    </footer>
+</body>
+</html>
